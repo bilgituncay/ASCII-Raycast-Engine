@@ -1,6 +1,6 @@
 # ASCII Raycast Engine
 
-A Wolfenstein 3D–style raycasting engine that renders a first-person 3D view entirely in ASCII, live, in your terminal. No graphics library — just `curses`, trigonometry, and character shading.
+A Wolfenstein 3D–style raycasting engine that renders a first-person 3D view in ASCII, live, in terminal. It does not use any graphics library.
 
 ## What it does
 
@@ -33,11 +33,4 @@ The engine adapts to your terminal size at runtime (it'll ask you to resize if t
 
 ## Why I built this
 
-Raycasting is one of the cleanest examples of getting real 3D-feeling perspective out of very cheap 2D math, and doing it in a terminal — with no framebuffer, no textures, just character density as a proxy for depth — forces you to confront exactly what information a "3D view" actually needs: distance per column, and nothing else. It's a good example of squeezing a real rendering pipeline (raycast → project → shade → draw) out of a single dependency-free file.
-
-## Possible extensions
-
-- Textured walls (mapping wall-hit position to a repeating ASCII texture pattern)
-- Sprites (enemies/items) via a simple z-buffer per column
-- A proper map file format instead of the hardcoded `MAP` list
-- Mouse-look support
+Raycasting is one of the cleanest examples of getting real 3D-feeling perspective out of very cheap 2D math, and doing it in a terminal — with no framebuffer, no textures, just character density as a proxy for depth — makes you work with exactly what information a "3D view" actually needs: distance per column, and nothing else.
